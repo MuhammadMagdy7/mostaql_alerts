@@ -1,0 +1,19 @@
+[mostaql]
+# صفحات المشاريع التي تُراقب. افتح مستقل، اختر التصنيف والترتيب «الأحدث»، وانسخ الرابط هنا.
+listing_urls = [
+  "https://mostaql.com/projects?category=development,ai-machine-learning&sort=latest",
+]
+interval_seconds = 300        # الحد الأدنى 120
+delay_seconds = 4             # فاصل بين كل صفحة والتي تليها
+max_age_hours = 24            # يتجاهل ما هو أقدم، مثلاً بعد إيقاف الجهاز
+first_run_projects = 3        # كم مشروعاً يعالج في أول تشغيل، والباقي يُعد مقروءاً
+user_agent = "mostaql-alerts/1.0 (personal project notifier)"
+
+[filter]
+min_score = 65                # من 100. ارفعه إن كثرت التنبيهات
+min_budget_usd = 0            # يقارن بأعلى ميزانية العميل، و0 يلغي الشرط
+exclude_words = []            # مثال: ["ووردبريس", "تصميم شعار"]
+
+[gemini]
+score_model = "gemini-3.5-flash-lite"
+proposal_model = "gemini-3.8-flash"
